@@ -1,0 +1,123 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@latest/dist/web/static/pretendard.css" />
+
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.calendar-header button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#stats {
+  text-align: center;
+  margin: 10px 0 20px;
+  font-weight: bold;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  max-width: 700px;
+  margin: 10px auto;
+  text-align: center;
+  font-weight: bold;
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.day {
+  background: white;
+  height: 90px;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 6px;
+  position: relative;
+}
+
+.day-number {
+  font-weight: bold;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #4a90e2;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.day.today {
+  background: #fff3cd;
+}
+
+.day.selected {
+  outline: 2px solid #4a90e2;
+}
+
+#diary {
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+textarea {
+  width: 100%;
+  height: 80px;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+
+  .calendar-header {
+    gap: 10px;
+  }
+
+  #calendar {
+    gap: 6px;
+  }
+
+  .day {
+    height: 60px;
+    padding: 4px;
+  }
+
+  .day-number {
+    font-size: 14px;
+  }
+
+  textarea {
+    height: 60px;
+  }
+}
+
+input,
+textarea,
+button {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
